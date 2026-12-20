@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://balla-tr.github.io/sitemap.xml
