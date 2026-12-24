@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balla TRAORE – Science de la Donnée, Python, R, Power BI | Alternance 2027</title>
+<meta name="description" content="Portfolio de Balla Traore, élève-ingénieur en science de la donnée à l'ENSAR (Niort). Python, R, SQL, Power BI. Recherche une alternance de 2 ans dès septembre 2027.">
+<meta name="author" content="Balla Traore">
+<link rel="canonical" href="https://balla-tr.github.io/portfolio.html">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Balla Traore – Science de la Donnée">
+<meta property="og:description" content="Je transforme les données en indicateurs fiables. Alternance dès septembre 2027.">
+<meta property="og:url" content="https://balla-tr.github.io/portfolio.html">
+<meta name="robots" content="index,follow">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Balla TRAORE","url":"https://balla-tr.github.io/portfolio.html","sameAs":["https://github.com/Balla-TR","https://www.linkedin.com/in/balla-traore-527140284/"],"jobTitle":"Élève-ingénieur en science de la donnée","alumniOf":[{"@type":"CollegeOrUniversity","name":"ENSAR – Université de Poitiers"},{"@type":"CollegeOrUniversity","name":"IUT Grand Ouest Normandie"}],"address":{"@type":"PostalAddress","addressLocality":"Niort","addressCountry":"FR"},"knowsAbout":["Data Science","Python","R","SQL","Power BI","Statistiques","ETL"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Navigation principale"><div class="wrap">
+  <a class="brand" href="home.html" aria-label="Retour à l’accueil"><span class="brand-name">Balla TRAORE</span><span class="brand-mark" aria-hidden="true"></span></a>
+  <button class="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+  <ul id="primary-nav-links" class="nav-links"><li><a href="home.html">Accueil</a></li><li><a href="#profil">Profil</a></li><li><a href="#outils">Outils</a></li><li><a href="#projets">Projets</a></li><li><a href="#posters">Posters</a></li><li><a href="#experiences">Expériences</a></li><li><a href="#hors-terrain">Hors du terrain</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div class="quick-actions" aria-label="Réseaux et apparence">
+    <a class="quick-action" href="https://github.com/Balla-TR" target="_blank" rel="noopener noreferrer" aria-label="Voir mon profil GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.77 2.45 3.8 1.75.1-.73.39-1.23.7-1.52-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.14 3.08-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+    <a class="quick-action" href="https://www.linkedin.com/in/balla-traore-527140284/" target="_blank" rel="noopener noreferrer" aria-label="Voir mon profil LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+    <button class="quick-action theme-toggle" id="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Changer le thème"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.8 8.8 0 0 1 8.9 3.8 9.2 9.2 0 1 0 20.2 15.1Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+  </div>
+</div></nav>
+
+<main>
+<header class="hero" id="accueil">
+  <canvas id="km" role="img" aria-label="Animation : algorithme k-means en cours d'exécution"></canvas>
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Je transforme les données en indicateurs fiables.</h1>
+      <p>Balla TRAORE, élève-ingénieur en science de la donnée à l'ENSAR.<br>Python, R, SQL et Power BI, de l'ETL jusqu'au tableau de bord.</p>
+      <div class="btns"><a class="btn b1" href="#projets">Voir mes projets</a><a class="btn b2" href="#contact">Me contacter</a><a class="btn b2" href="CV_Balla_TRAORE.pdf" download>Télécharger mon CV</a></div>
+    </div>
+    <figure class="hero-photo">
+      <img src="photo-balla.jpg" alt="Portrait de Balla Traore" fetchpriority="high">
+    </figure>
+  </div>
+  <div class="hud"><span id="hud">k-means · k=3 · itération 0</span><button id="rst" type="button">Relancer</button></div>
+</header>
+
+<div class="stats"><div class="wrap">
+  <div class="stat-card" tabindex="0" aria-label="3 stages en data" aria-describedby="stat-detail-stages"><b data-n="3" data-s="">0</b><span>stages en data</span><small class="stat-detail" id="stat-detail-stages" role="tooltip">Trois expériences professionnelles en traitement et analyse de données.</small></div>
+  <div class="stat-card" tabindex="0" aria-label="72 109 hommes suivis dans AGRICAN" aria-describedby="stat-detail-agrican"><b data-n="72109" data-s="" data-format="fr">0</b><span>hommes suivis dans AGRICAN</span><small class="stat-detail" id="stat-detail-agrican" role="tooltip">Effectif masculin de la cohorte AGRICAN étudié dans le projet sur le cancer de la prostate.</small></div>
+  <div class="stat-card" tabindex="0" aria-label="38 outils présentés" aria-describedby="stat-detail-tools"><b data-n="38" data-s="">0</b><span>outils présentés</span><small class="stat-detail" id="stat-detail-tools" role="tooltip">Langages, logiciels et plateformes présentés dans la section Technologies &amp; outils.</small></div>
+  <div class="stat-card" tabindex="0" aria-label="23 projets présentés" aria-describedby="stat-detail-projects"><b data-n="23" data-s="">0</b><span>projets présentés</span><small class="stat-detail" id="stat-detail-projects" role="tooltip">Les 23 projets sont accessibles dans la galerie complète avec ses filtres.</small></div>
+  <div class="stat-card" tabindex="0" aria-label="Alternance dès septembre 2027" aria-describedby="stat-detail-alternance"><b data-n="2027" data-s="">0</b><span>alternance dès septembre</span><small class="stat-detail" id="stat-detail-alternance" role="tooltip">Je recherche une alternance de deux ans pour ma 2ᵉ et ma 3ᵉ année, à partir de septembre 2027.</small></div>
+</div></div>
+
+<section class="about" id="profil"><div class="wrap">
+  <div>
+    <h2>Profil</h2>
+    <p>Élève-ingénieur en première année de science de la donnée à l'ENSAR, je recherche une alternance de deux ans à partir de septembre 2027 en data, intelligence artificielle, informatique décisionnelle ou statistiques appliquées.</p>
+    <p>Fort de trois stages en ETL, SQL, Power BI, R et Python, je suis curieux, rigoureux et autonome. Je veux contribuer à la prise de décision. Rythme : 2 semaines en entreprise, 2 semaines en école.</p>
+    <ul class="profile-points">
+      <li>Alternance de deux ans recherchée dès septembre 2027.</li>
+      <li>Domaines visés : data science, intelligence artificielle, BI et statistiques appliquées.</li>
+      <li>Rythme : deux semaines en entreprise, deux semaines à l'école.</li>
+      <li>Expérience en ETL, SQL, Power BI, R et Python, acquise pendant trois stages en data.</li>
+    </ul>
+  </div>
+</div>
+<div class="wrap edu">
+  <article tabindex="0" class="edu-card"><div class="edu-logos"><img class="edu-flag" src="France.png" alt="Drapeau français"><img class="edu-school" src="ENSAR.png" alt="Logo ENSAR"></div><time>2026 – 2029</time><h3>Diplôme d'ingénieur Science de la Donnée</h3><span>ENSAR, Niort</span><p class="edu-detail">J’y approfondis la science des données : statistiques, modélisation, programmation et analyse pour éclairer la prise de décision.</p><small class="edu-hint">Survole pour découvrir les acquis <span aria-hidden="true">＋</span></small></article>
+  <article tabindex="0" class="edu-card"><div class="edu-logos"><img class="edu-flag" src="France.png" alt="Drapeau français"><img class="edu-school" src="IUT Caen.jpg" alt="Logo IUT Grand Ouest Normandie"></div><time>2023 – 2026</time><h3>BUT Science des Données</h3><span>IUT Grand Ouest Normandie, Lisieux</span><p class="edu-detail">Formation en statistiques, programmation, bases de données, datavisualisation et réalisation de tableaux de bord.</p><small class="edu-hint">Survole pour découvrir les acquis <span aria-hidden="true">＋</span></small></article>
+  <article tabindex="0" class="edu-card"><div class="edu-logos"><img class="edu-flag" src="Mali.png" alt="Drapeau malien"><img class="edu-school" src="CFP-STAT.jpg" alt="Logo CFP-STAT"></div><time>2021 – 2023</time><h3>DUT Statistique et Traitement Informatique des Données</h3><span>CFP-STAT, Mali</span><p class="edu-detail">J’y ai acquis des bases en statistique appliquée, traitement informatique et exploitation de données.</p><small class="edu-hint">Survole pour découvrir les acquis <span aria-hidden="true">＋</span></small></article>
+  <article tabindex="0" class="edu-card"><div class="edu-logos"><img class="edu-flag" src="Mali.png" alt="Drapeau malien"></div><time>2020 – 2021</time><h3>Baccalauréat Sciences Exactes</h3><span>Lycée Niampéré Ballo, Mali</span><p class="edu-detail">Cette formation m’a apporté des bases en mathématiques et sciences, ainsi qu’une méthode de raisonnement analytique.</p><small class="edu-hint">Survole pour découvrir les acquis <span aria-hidden="true">＋</span></small></article>
+</div></section>
+
+<section class="alt" id="outils"><div class="wrap">
+  <h2>Technologies &amp; outils</h2>
+  <p class="lead">Un aperçu de mon environnement technique, classé par ordre alphabétique.</p>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+  <h2>Compétences</h2>
+  <p class="lead">Mes compétences techniques et ma façon de travailler en équipe.</p>
+  <div class="skills-columns">
+    <div class="skills-item skills-knowhow">
+      <img class="skills-illustration" src="bitmoji-savoir-faire-transparent.png" alt="Bitmoji souriant qui présente les compétences" loading="lazy">
+      <article class="skills-card"><div class="skills-content"><span class="skills-kicker">Compétences techniques</span><h3>Savoir-faire</h3>
+        <div class="skills-groups">
+          <section class="skills-group"><h4>Statistiques</h4><p>Explorer des données, réaliser des tests et construire des modèles de régression.</p></section>
+          <section class="skills-group"><h4>Data science</h4><p>Préparer les données, appliquer des méthodes de classification et évaluer les résultats.</p></section>
+          <section class="skills-group"><h4>Data &amp; visualisation</h4><p>Créer des traitements avec Python et SQL, puis présenter les résultats avec Power BI.</p></section>
+        </div>
+      </div></article>
+    </div>
+    <div class="skills-item skills-soft">
+      <img class="skills-illustration" src="bitmoji-savoir-etre-transparent.png" alt="Bitmoji souriant qui montre sa détermination" loading="lazy">
+      <article class="skills-card"><div class="skills-content"><span class="skills-kicker">Qualités humaines</span><h3>Savoir-être</h3>
+        <div class="skills-groups">
+          <section class="skills-group"><h4>Organisé et rigoureux</h4><p>Je structure mon travail, vérifie les détails et respecte les délais.</p></section>
+          <section class="skills-group"><h4>Autonome et curieux</h4><p>J’aime apprendre, m’adapter et chercher des solutions face aux difficultés.</p></section>
+          <section class="skills-group"><h4>À l’écoute et coopératif</h4><p>Je communique clairement et contribue au travail collectif.</p></section>
+        </div>
+      </div></article>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="projets"><div class="wrap">
+  <h2>Projets académiques</h2>
+  <p class="lead">Une sélection de projets. La flèche ouvre la présentation complète et un aperçu du résultat.</p>
+  <div class="projects-carousel" id="projects-carousel">
+    <button class="project-page-arrow" id="projects-previous" type="button" aria-label="Voir les projets précédents" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <div class="project-page-indicator" id="projects-page-indicator" aria-live="polite"></div>
+    <div class="grid">
+    <article class="proj" data-t="sae3" data-project-info="cancer" data-project-document="documents/Rapport/Rapport_Cancer.pdf"><img class="proj-image" src="img/projects/prostate.jpg" alt="Extrait du code SAS de préparation des données AGRICAN" loading="lazy"><div class="proj-body"><h3>Expositions agricoles et cancer de la prostate</h3><p>Analyse des habitudes de vie et des pratiques agricoles associées au risque de cancer dans la cohorte AGRICAN.</p><div class="chips"><span>SAS</span><span>Statistiques inférentielles</span><span>Modèle de Cox</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="olist" data-project-document="documents/Rapport/Project_datawerhouse-2.pdf"><img class="proj-image" src="img/projects/olist.png" alt="Aperçu du projet d’analyse e-commerce Olist" loading="lazy"><div class="proj-body"><h3>Analyse e-commerce Olist et tableau de bord</h3><p>Centraliser les données de commandes et suivre les ventes, les livraisons et la satisfaction client.</p><div class="chips"><span>Jupyter Notebook</span><span>Python</span><span>Qlik Sense</span><span>Datawarehouse</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="creditDefault" data-project-document="documents/Rapport/Data_mining_DADIE_SOW.pdf"><img class="proj-image" src="img/projects/data-mining.jpg" alt="Illustration du scoring et du risque de défaut de paiement" loading="lazy"><div class="proj-body"><h3>Prédiction du risque de défaut de paiement</h3><p>Préparer les données bancaires, comparer des modèles et estimer le risque de défaut.</p><div class="chips"><span>Python</span><span>Jupyter Notebook</span><span>SMOTE</span><span>XGBoost</span><span>Streamlit</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="agricanModels" data-project-document="documents/Rapport/Project_Morlais.pdf"><img class="proj-image" src="img/projects/agrican.png" alt="Cohorte AGRICAN, agriculture et santé" loading="lazy"><div class="proj-body"><h3>Modélisation statistique pour les données complexes</h3><p>Comparer des modèles pour prédire la présence d’une maladie à partir des parcours agricoles.</p><div class="chips"><span>RStudio</span><span>Régression logistique</span><span>Bagging et boosting</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="sae301"><img class="proj-image" src="img/projects/Plan.png" alt="Visuel du projet de plan d’expérience sur un matériau" loading="lazy"><div class="proj-body"><h3>Recueil et analyse de données par échantillonnage ou plan d'expérience</h3><p>Étude de l’effet de la température, de la durée de cuisson et des additifs sur la résistance mécanique.</p><div class="chips"><span>RStudio</span><span>Plotly</span><span>metR</span><span>patchwork</span></div></div></article>
+    
+    <article class="proj" data-t="sae3" data-project-info="sae303"><img class="proj-image" src="img/projects/previsions.jpg" alt="Visuel d’analyse des séries temporelles de matières premières" loading="lazy"><div class="proj-body"><h3>Prévision des prix des matières premières</h3><p>Analyse de séries temporelles du café, cacao, jus d’orange, sucre et pétrole depuis 2010.</p><div class="chips"><span>RStudio</span><span>R Markdown</span><span>LaTeX</span><span>Séries temporelles</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="sae304"><img class="proj-image" src="img/projects/CNIL.jpg" alt="Visuel de conformité réglementaire des données" loading="lazy"><div class="proj-body"><h3>Conformité réglementaire des données</h3><p>Étude des obligations RGPD et des bonnes pratiques de protection des données personnelles.</p><div class="chips"><span>RGPD</span><span>CNIL</span><span>Word</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="sae401" data-project-document="documents/Rapport/Analyse_de_données_relatives_au_Grand_Prix_de_golf_de_la_Côte_d_Albâtre_2024.pdf"><img class="proj-image" src="img/projects/golf.png" alt="Visuel de modélisation des scores de golf" loading="lazy"><div class="proj-body"><h3>Modélisation des scores du Grand Prix de golf 2024</h3><p>Régression linéaire et tests statistiques pour étudier les scores des joueurs et leur index.</p><div class="chips"><span>RStudio</span><span>Régression linéaire</span><span>Tests statistiques</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="sae402" data-project-document="documents/Rapport/Rapport.pdf"><img class="proj-image" src="img/projects/multivariée.jpg" alt="Visuel de l’analyse multivariée AGRICAN" loading="lazy"><div class="proj-body"><h3>Analyse multivariée des parcours agricoles AGRICAN</h3><p>ACP et clustering pour identifier des profils homogènes d’exposition professionnelle.</p><div class="chips"><span>RStudio</span><span>Excel</span><span>ACP</span><span>Clustering</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="sgbd"><img class="proj-image" src="img/projects/sae-sgbd.png" alt="Illustration de base de données et de reporting" loading="lazy"><div class="proj-body"><h3>Création de reporting à partir d’un SGBD relationnel</h3><p>Créer une base de données Instagram et produire des rapports à partir de requêtes SQL.</p><div class="chips"><span>SQL</span><span>Excel</span><span>Spyder</span><span>Word</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="filesData"><img class="proj-image" src="img/projects/sae-fichiers.png" alt="Illustration de fichiers de données" loading="lazy"><div class="proj-body"><h3>Écriture et lecture de fichiers de données</h3><p>Nettoyer un fichier Open Food Facts et intégrer ses données dans une base relationnelle.</p><div class="chips"><span>Python</span><span>Pandas</span><span>MySQL</span><span>CSV</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="bikeSummary"><img class="proj-image" src="img/projects/statistique.png" alt="Illustration de synthèses statistiques" loading="lazy"><div class="proj-body"><h3>Préparation et synthèses d’un tableau de données</h3><p>Préparer des données de location de vélos à New York pour une première analyse exploratoire.</p><div class="chips"><span>RStudio</span><span>Excel</span><span>Word</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="economicsCourse"><img class="proj-image" src="img/projects/sae-entreprise.jpg" alt="Illustration de production de données en entreprise" loading="lazy"><div class="proj-body"><h3>Apprendre en situation la production de données en entreprise</h3><p>Cours d’économie sur la production et l’utilisation des données dans une entreprise.</p><div class="chips"><span>Économie</span><span>Entreprise</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="territoryEnglish"><img class="proj-image" src="img/projects/sae-territoire.jpg" alt="Illustration d'un territoire et d'indicateurs" loading="lazy"><div class="proj-body"><h3>Présentation en anglais d’un territoire économique et culturel</h3><p>Présenter des repères économiques et culturels d’un territoire à l’aide de données et de visuels.</p><div class="chips"><span>Anglais</span><span>Économie</span><span>Visualisation</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="survey"><img class="proj-image" src="img/projects/sae-enquete.jpg" alt="Illustration d'une enquête et de ses réponses" loading="lazy"><div class="proj-body"><h3>Mise en œuvre d’une enquête</h3><p>Réaliser une enquête par questionnaire auprès de 100 élèves du lycée Victor Hugo à Caen, puis analyser les réponses.</p><div class="chips"><span>RStudio</span><span>Questionnaire</span><span>Statistiques</span></div></div></article>
+    <article class="proj" data-t="sae2"><img class="proj-image" src="img/projects/sae-regression.jpg" alt="Illustration d'une régression sur des données" loading="lazy"><div class="proj-body"><h3>Régression sur données réelles</h3><p>Étudier les relations entre variables et interpréter une régression appliquée à des données réelles.</p><div class="chips"><span>Régression</span><span>Modélisation</span><span>RStudio</span></div></div></article>
+    <article class="proj" data-t="sae2" data-project-info="performanceIndicators"><img class="proj-image" src="img/projects/sae-indicateurs.jpg" alt="Illustration d'indicateurs de performance" loading="lazy"><div class="proj-body"><h3>Construction et présentation d’indicateurs de performance</h3><p>Construire des indicateurs de suivi et les présenter dans un format adapté à la décision.</p><div class="chips"><span>KPI</span><span>Tableau de bord</span><span>Performance</span></div></div></article>
+    <article class="proj" data-t="sae2" data-project-info="deathsFrance"><img class="proj-image" src="img/projects/deces-france.jpg" alt="Rose déposée sur une tombe, illustration du projet sur les décès" loading="lazy"><div class="proj-body"><h3>Analyse des décès en France (2019–2022)</h3><p>Étudier l’évolution des décès en France, avec un zoom sur leur répartition par sexe et département en Normandie.</p><div class="chips"><span>RStudio</span><span>Statistiques</span><span>Datavisualisation</span></div></div></article><article class="proj" data-t="sae2" data-project-info="europeennes" data-project-document="documents/Rapport/Rapport2.pdf"><img class="proj-image" src="img/projects/elections.png" alt="Organisation et analyse des résultats des élections européennes 2024" loading="lazy"><div class="proj-body"><h3>Analyse des élections européennes 2024</h3><p>Analyser les résultats par bureau de vote et cartographier les scores des listes dans les régions.</p><div class="chips"><span>R</span><span>ggplot2</span><span>Excel</span><span>Cartographie</span></div></div></article>
+    <article class="proj" data-t="sae2" data-project-info="prenoms"><img class="proj-image" src="img/projects/Bebe.jpg" alt="Visualisation de l’évolution des prénoms et des naissances en France" loading="lazy"><div class="proj-body"><h3>Prénoms en France : tendances et territoires (1900–2017)</h3><p>Explorer 2,6 millions de naissances : évolution des prénoms, écarts entre filles et garçons et différences entre départements.</p><div class="chips"><span>R</span><span>Open data</span><span>Statistiques</span><span>Datavisualisation</span></div></div></article>
+    <article class="proj" data-t="sae2" data-project-info="cosql" data-project-document="documents/Rapport/Data_Mining.pdf"><img class="proj-image" src="img/projects/cosql.png" alt="Schéma de comparaison entre SQL et NoSQL autour du modèle coSQL" loading="lazy"><div class="proj-body"><h3>Modèle coSQL : unifier SQL et NoSQL</h3><p>Étude théorique des modèles relationnels et objet, et des pistes vers un langage de requête universel.</p><div class="chips"><span>SQL</span><span>NoSQL</span><span>Interopérabilité</span><span>Théorie des catégories</span></div></div></article>
+    <article class="proj" data-t="sae3" data-project-info="awsScoring"><img class="proj-image" src="img/projects/aws-credit-pipeline.jpg" alt="Pipeline de scoring crédit avec AWS Glue, Apache Spark et Streamlit" loading="lazy"><div class="proj-body"><h3>Scoring crédit Big Data avec AWS et Spark</h3><p>Pipeline automatisé de scoring crédit : intégration des données, modélisation distribuée et déploiement d’une application.</p><div class="chips"><span>AWS Glue</span><span>Apache Spark</span><span>Google Colab</span><span>Streamlit</span><span>XGBoost</span><span>SMOTE</span></div></div></article>
+    <article class="proj" data-t="sae1" data-project-info="sampling" data-project-document="documents/Rapport/Traore_Balla.pdf"><img class="proj-image" src="img/projects/sondage-simple.jpg" alt="Échantillon de données et distribution de moyennes simulées" loading="lazy"><div class="proj-body"><h3>Estimation par sondage simple</h3><p>Étudier la distribution d’une population et simuler l’estimation de sa moyenne pour plusieurs tailles d’échantillon.</p><div class="chips"><span>SAS</span><span>Sondage</span><span>Estimation</span><span>Simulation</span></div></div></article>
+    </div>
+    <button class="project-page-arrow" id="projects-next" type="button" aria-label="Voir les projets suivants"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+  <div class="projects-more-wrap"><button id="projects-toggle" class="projects-toggle" type="button" aria-expanded="false"><span>Tous mes projets</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+</div></section>
+<dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+  <div class="project-dialog-actions"><button class="project-zoom" type="button" aria-label="Agrandir la fiche projet" title="Agrandir la fiche projet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/></svg></button><button class="project-dialog-close" type="button" aria-label="Fermer le projet">×</button></div>
+  <div class="project-dialog-visual"><img id="project-dialog-image" alt=""><span class="project-dialog-caption">Visuel du projet</span></div>
+  <div class="project-dialog-content"><h2 id="project-dialog-title"></h2><p class="project-dialog-summary" id="project-dialog-summary"></p><h3>Présentation du projet</h3><p id="project-dialog-description"></p><section class="project-detail-extra" id="project-organization-section" hidden><h3>Organisation du travail</h3><p id="project-dialog-organization"></p></section><section class="project-detail-extra" id="project-approach-section" hidden><h3>Démarche et résolution</h3><p id="project-dialog-approach"></p></section><h3>Technologies utilisées</h3><div class="project-dialog-tools" id="project-dialog-tools"></div><h3>Résultats</h3><p id="project-dialog-result"></p><section class="project-detail-extra" id="project-visuals-section" hidden><h3>Visuels</h3><p id="project-dialog-visual-text"></p><figure class="project-detail-figure"><button class="project-detail-image-open" type="button" aria-label="Agrandir le visuel du projet"><img id="project-dialog-detail-image" alt=""></button><figcaption id="project-dialog-visual-caption"></figcaption></figure></section><section class="project-detail-extra" id="project-conclusion-section" hidden><h3>Conclusion</h3><p id="project-dialog-conclusion"></p></section><p class="project-dialog-footer-summary" id="project-dialog-footer-summary" hidden></p><a class="project-dialog-resource" id="project-dialog-resource" hidden download>Télécharger le document complet <span aria-hidden="true">↗</span></a></div>
+</dialog>
+<dialog class="visual-lightbox" id="visual-lightbox" aria-label="Visuel du projet agrandi">
+  <button class="visual-lightbox-close" type="button" aria-label="Fermer l’image agrandie">×</button>
+  <img id="visual-lightbox-image" alt="">
+  <p id="visual-lightbox-caption"></p>
+</dialog>
+
+<dialog class="project-explorer" id="project-explorer" aria-labelledby="project-explorer-title">
+  <div class="project-explorer-shell">
+    <header class="project-explorer-header">
+      <div><span class="project-explorer-eyebrow">Portfolio · galerie complète</span><h2 id="project-explorer-title">Tous mes projets</h2><p>Explore mes réalisations et filtre-les par domaine ou par outil.</p></div>
+      <button class="project-explorer-close" type="button" aria-label="Fermer la galerie">×</button>
+    </header>
+    <div class="project-explorer-controls">
+      <label class="project-explorer-search"><span>Rechercher</span><input id="project-search" type="search" placeholder="Un projet, un sujet…" autocomplete="off"></label>
+      <label class="project-explorer-select"><span>Domaine</span><select id="project-domain"><option value="all">Tous les domaines</option><option value="ml">Machine learning</option><option value="statistics">Statistiques</option><option value="data">Data &amp; BI</option><option value="database">Bases de données</option><option value="visual">Visualisation</option><option value="other">Autres projets</option></select></label>
+      <label class="project-explorer-select"><span>Technologie ou langage</span><select id="project-technology"><option value="all">Toutes les technologies</option></select></label>
+      <button class="project-explorer-reset" id="project-reset" type="button">Réinitialiser</button>
+    </div>
+    <div class="project-explorer-meta"><span id="project-explorer-count" aria-live="polite"></span><span class="project-explorer-hint">Sélectionne la flèche d’un projet pour ouvrir sa fiche.</span></div>
+    <div class="project-explorer-grid" id="project-explorer-grid"></div>
+    <p class="project-explorer-empty" id="project-explorer-empty" hidden>Aucun projet ne correspond à ces filtres.</p>
+  </div>
+</dialog>
+
+<section class="posters-section" id="posters">
+  <div class="wrap">
+    <header class="posters-heading">
+      <h2>Posters scientifiques</h2>
+      <p class="lead">Deux posters pour présenter des méthodes statistiques et des analyses de données de façon visuelle.</p>
+    </header>
+    <div class="poster-grid">
+      <article class="poster-card">
+        <div class="poster-card-top"><span class="poster-number">01</span><span class="poster-label">Machine learning · Classification</span></div>
+        <a class="poster-preview" href="documents/Rapport/Groupe%203/Poster.pdf" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand le poster sur la méthode k-NN"><img src="img/posters/knn-poster.png" alt="Poster complet présentant la méthode des k plus proches voisins" loading="lazy"></a>
+        <div class="poster-card-content"><h3>Comprendre la méthode des k plus proches voisins</h3><p>Présentation du fonctionnement du k-NN : calcul des distances, choix des voisins et attribution d’une classe, avec une mise en œuvre en Scikit-learn.</p><div class="poster-tags"><span>Python</span><span>Scikit-learn</span><span>k-NN</span></div><div class="poster-actions"><a class="poster-action poster-action-primary" href="documents/Rapport/Groupe%203/Poster.pdf" target="_blank" rel="noopener noreferrer">Voir en grand <span aria-hidden="true">↗</span></a><a class="poster-action" href="documents/Rapport/Groupe%203/Poster.pdf" download>Télécharger le PDF <span aria-hidden="true">↓</span></a></div></div>
+      </article>
+      <article class="poster-card">
+        <div class="poster-card-top"><span class="poster-number">02</span><span class="poster-label">Statistiques · Séries temporelles</span></div>
+        <a class="poster-preview" href="documents/Rapport/Poster%20S%C3%A9rie%20Temp.pdf" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir en grand le poster sur les séries temporelles"><img src="img/posters/commodity-series-poster.png" alt="Poster complet sur les séries temporelles des matières premières" loading="lazy"></a>
+        <div class="poster-card-content"><h3>Décrire et prévoir les prix des matières premières</h3><p>Analyse des cotations du café, du cacao, du jus d’orange, du pétrole et du sucre : saisonnalités, évolutions et relations entre les séries.</p><div class="poster-tags"><span>Séries temporelles</span><span>Matières premières</span><span>Datavisualisation</span></div><div class="poster-actions"><a class="poster-action poster-action-primary" href="documents/Rapport/Poster%20S%C3%A9rie%20Temp.pdf" target="_blank" rel="noopener noreferrer">Voir en grand <span aria-hidden="true">↗</span></a><a class="poster-action" href="documents/Rapport/Poster%20S%C3%A9rie%20Temp.pdf" download>Télécharger le PDF <span aria-hidden="true">↓</span></a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="experiences"><div class="wrap">
+  <h2>Expériences</h2>
+  <p class="lead">Du plus récent au plus ancien.</p>
+  <div class="tl">
+    <div class="job"><div class="job-date"><time datetime="2026">2026</time><span>Mai — Août</span></div><h3>Stagiaire Data</h3><p class="co">Lourmel, Paris</p>
+      <ul><li>Développement et automatisation de flux ETL en Python.</li><li>Extractions et traitements de données en SQL.</li><li>Tableaux de bord Power BI pour le pilotage d'activités, suivi des KPIs.</li><li>Contrôle qualité, fiabilisation des données et documentation des processus.</li></ul></div>
+    <div class="job"><div class="job-date"><time datetime="2025">2025</time><span>Juin — Août</span></div><h3>Stagiaire Data Analyst</h3><p class="co">AFRISTAT, Mali</p>
+      <ul><li>Nettoyage et fiabilisation d'une base de données interne.</li><li>Analyse statistique avec R et création d'indicateurs de qualité.</li><li>Prototype de codification automatique des professions avec Python.</li></ul></div>
+    <div class="job"><div class="job-date"><time datetime="2023">2023</time><span>Mai — Juillet</span></div><h3>Stagiaire Technicien supérieur</h3><p class="co">CPS/SS.DS.PF, Mali</p>
+      <ul><li>Assistance aux utilisateurs et mise à jour des données sur Excel.</li><li>Traitement des données et gestion des bases de données.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="alt" id="hors-terrain"><div class="wrap">
+  <h2>Hors du terrain</h2>
+  <p class="lead">Ce que j'aime en dehors des données.</p>
+  <div class="hob">
+    <article class="ph hobby-basket"><div class="hobby-visual"><img src="img/hobbies/football-transparent.png" alt="Ballon de football" loading="lazy"></div><div class="hobby-copy"><h3>Football</h3><p>Je joue au football pour me dépenser et partager l’esprit d’équipe.</p></div></article>
+    <article class="ph hobby-games"><div class="hobby-visual"><img src="img/hobbies/jeux-video-transparent.png" alt="Illustration d'une manette de jeu vidéo" loading="lazy"></div><div class="hobby-copy"><h3>Jeux vidéo</h3><p>J’aime les jeux de stratégie qui font travailler la réflexion et les réflexes.</p></div></article>
+    <article class="ph hobby-reading"><div class="hobby-visual"><img src="img/hobbies/lecture.png" alt="Illustration d'un livre ouvert" loading="lazy"></div><div class="hobby-copy"><h3>Lecture</h3><p>Je profite parfois de mon temps libre pour lire et découvrir de nouvelles idées.</p></div></article>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="contact-panel">
+    <div class="contact-copy"><span class="contact-kicker">Échangeons</span><h2>Contact</h2><p>Une question ou une opportunité ? Écris-moi.</p><a class="contact-email" href="mailto:balla.traore@etu.univ-poitiers.fr">balla.traore@etu.univ-poitiers.fr <span aria-hidden="true">↗</span></a></div>
+    <form class="contact-form" id="contact-form">
+      <label for="contact-email-input">Votre adresse e-mail</label><input id="contact-email-input" name="email" type="email" autocomplete="email" placeholder="vous@exemple.fr" required>
+      <label for="contact-message-input">Message</label><textarea id="contact-message-input" name="message" rows="5" placeholder="Écris ton message ici…" required></textarea>
+      <button class="btn b1" type="submit">Envoyer le message <span aria-hidden="true">↗</span></button>
+      <p class="contact-note">L’envoi ouvre votre messagerie avec le message préparé.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer>© 2026 Balla Traore · Élève-ingénieur Science de la Donnée · Niort</footer>
+<div class="end-runway" aria-hidden="true"></div>
+<div class="end-curtain" id="end-curtain">
+  <div class="end-curtain-panel end-curtain-left"></div><div class="end-curtain-panel end-curtain-right"></div>
+  <span class="end-curtain-rope end-curtain-rope-left"></span><span class="end-curtain-rope end-curtain-rope-right"></span>
+  <div class="end-curtain-message" id="end-curtain-message" role="status" aria-live="polite" aria-hidden="true"><strong id="end-curtain-title">Fin de la visite.</strong><span id="end-curtain-subtitle">La data, elle, continue !</span></div>
+</div>
+
+<script>
+(function(){
+  /* Logos (simple-icons). Si un logo ne charge pas, des initiales s'affichent.
+     Tu peux aussi pointer vers tes propres fichiers, ex. img/outils/python.png */
+  var T=[
+    ["Access","microsoftaccess","logo-Access.png"],["AWS","amazonwebservices","logo-AWS.png"],["C","c"],["Canva","canva","Canva.jpg"],["CSS3","css3","css3.png"],["Dagster","dagster","logo-Dagster.png"],["draw.io","drawio","logo-draw-io.png"],["DuckDB","duckdb","logo-DuckDB.png"],["Excel","microsoftexcel","Excel.png"],["Gantt projet","ganttproject","logo-Gantt-Projet.png"],["Git","git"],["GitHub","github"],["Google Colab","googlecolab","logo-Google-Colab.png"],["HTML5","html5"],["JavaScript","javascript","logo-JavaScript.png"],["Jupyter","jupyter"],["LaTeX","latex","logo-LaTeX.png"],["Marp","marp","logo-Marp.png"],["Microsoft Forms","microsoftforms","logo-Microsoft-Forms.png"],["Microsoft Teams","microsoftteams","logo-Microsoft-Teams.png"],["MongoDB","mongodb"],["MySQL","mysql"],["NumPy","numpy","logo-NumPy.png"],["Oracle","oracle","logo-Oracle.png"],["PostgreSQL","postgresql","logo-PostgreSQL.png"],["Power BI","powerbi","Power-BI-nouveau.png"],["Power Query","powerquery","logo-Power-Query.png"],["PySpark","apachespark","logo-PySpark.png"],["Python","python","logo-Python.png"],["QGIS","qgis","logo-QGIS.png"],["Qlik Sense","qlik","logo-Qlik.png"],["RStudio","rstudio","Rstudio.png"],["SAS","sas","SAS.png"],["SharePoint","microsoftsharepoint","logo-SharePoint.png"],["SQuirreL SQL","squirrel","squirrel.png"],["SQLite","sqlite"],["Tableau","tableau","Tableau-nouveau.png"],["VBA","visualbasic","logo-VBA.png"],["VS Code","visualstudiocode","logo-VS-Code.png"]
+  ];
+  var tl=document.getElementById('tools');
+  var descriptions={
+    "Access":"Créer et gérer des bases de données relationnelles avec des formulaires et des requêtes.","AWS":"Utiliser des services cloud pour héberger des applications, stocker des données et exécuter des traitements.","C":"Programmer des applications performantes et proches du fonctionnement de l’ordinateur.","Canva":"Créer des présentations, des visuels et des supports de communication.","CSS3":"Mettre en forme les pages web : couleurs, dispositions, animations et adaptation aux écrans.","Dagster":"Orchestrer des pipelines de données et suivre leurs exécutions.","draw.io":"Dessiner des diagrammes, des organigrammes et des schémas de données.","DuckDB":"Analyser rapidement des données avec une base SQL légère, intégrée aux fichiers locaux.","Excel":"Organiser, calculer et analyser des données dans des tableaux et graphiques.","Gantt projet":"Planifier un projet, ses tâches, ses dépendances et son calendrier.","Git":"Suivre les modifications du code et gérer les différentes versions d’un projet.","GitHub":"Héberger des projets Git et collaborer sur le code.","Google Colab":"Écrire et exécuter du Python dans des notebooks en ligne.","HTML5":"Structurer le contenu des pages web avec des éléments et des formulaires.","JavaScript":"Ajouter des interactions et des comportements dynamiques aux pages web.","Jupyter":"Explorer et documenter des analyses dans des notebooks interactifs.","LaTeX":"Rédiger des documents et rapports avec une mise en page précise, notamment scientifique.","Marp":"Créer des présentations à partir de fichiers Markdown.","Microsoft Forms":"Créer des questionnaires et collecter des réponses en ligne.","Microsoft Teams":"Communiquer et collaborer en équipe grâce aux conversations, réunions et fichiers.","MongoDB":"Stocker et interroger des données sous forme de documents flexibles.","MySQL":"Gérer et interroger des bases de données relationnelles avec SQL.","NumPy":"Effectuer des calculs numériques et manipuler des tableaux en Python.","Oracle":"Gérer des bases de données relationnelles et exécuter des requêtes SQL.","PostgreSQL":"Gérer des bases de données relationnelles avec SQL et des fonctionnalités avancées.","Power BI":"Créer des rapports et tableaux de bord interactifs pour analyser des données.","Power Query":"Importer, nettoyer et transformer des données de façon reproductible.","PySpark":"Traiter des volumes importants de données avec Apache Spark et Python.","Python":"Programmer des analyses, automatisations et applications de données.","QGIS":"Visualiser, analyser et cartographier des données géographiques.","Qlik Sense":"Explorer des données et créer des tableaux de bord interactifs.","RStudio":"Un environnement de travail pour programmer en R, analyser des données et créer des visualisations.","SAS":"Préparer et analyser des données avec les outils statistiques SAS.","SharePoint":"Partager des documents et organiser des espaces de travail d’équipe.","SQuirreL SQL":"Se connecter à différents systèmes de bases de données, parcourir les tables et exécuter des requêtes SQL depuis une interface graphique.","SQLite":"Utiliser une base de données SQL légère intégrée à une application ou un fichier.","Tableau":"Construire des visualisations et tableaux de bord interactifs.","VBA":"Automatiser des tâches dans Excel et d’autres applications Microsoft Office.","VS Code":"Écrire, organiser et déboguer du code dans un éditeur extensible."
+  };
+  var track=document.createElement('div');track.className='tools-track';
+  var guide=document.createElement('aside');guide.className='tool-guide';guide.hidden=true;guide.setAttribute('aria-live','polite');
+  var avatar=new Image();avatar.className='tool-guide-avatar';avatar.src='bitmoji.png';avatar.alt='';
+  var guideCopy=document.createElement('div');guideCopy.className='tool-guide-copy';
+  var guideTitle=document.createElement('strong');var guideText=document.createElement('p');
+  guideCopy.appendChild(guideTitle);guideCopy.appendChild(guideText);guide.appendChild(avatar);guide.appendChild(guideCopy);
+  function showGuide(t){guideTitle.textContent=t[0];guideText.textContent=descriptions[t[0]]||'Outil utilisé dans mon environnement de travail.';guide.hidden=false;}
+  tl.parentNode.insertBefore(guide,tl.nextSibling);
+  function addTools(list,duplicate){
+    list.forEach(function(t){
+      var d=document.createElement('div');d.className='tool';
+      if(duplicate){d.setAttribute('aria-hidden','true');d.tabIndex=-1}
+      else{d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label','Afficher la présentation de '+t[0]);}
+      var i=new Image();i.alt=duplicate?'':t[0];i.loading='eager';i.decoding='async';
+      i.onerror=function(){if(!i.dataset.backup){i.dataset.backup='1';i.src='https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/'+t[1]+'.svg'}};
+      i.src=t[2]||('https://cdn.simpleicons.org/'+t[1]);
+      var s=document.createElement('span');s.textContent=t[0];
+      d.appendChild(i);d.appendChild(s);d.addEventListener('mouseenter',function(){showGuide(t)});d.addEventListener('focus',function(){showGuide(t)});d.addEventListener('click',function(){showGuide(t)});track.appendChild(d);
+    });
+  }
+  tl.appendChild(track);addTools(T,false);addTools(T,true);
+  var toolArea=tl.parentNode;
+  toolArea.addEventListener('mouseleave',function(){guide.hidden=true});
+  toolArea.addEventListener('focusout',function(e){if(!toolArea.contains(e.relatedTarget))guide.hidden=true});
+
+  /* k-means en direct */
+  var cv=document.getElementById('km'),x=cv.getContext('2d'),hud=document.getElementById('hud');
+  var COL=['#d47a20','#6857c8','#087f8c'],W,H,P=[],C=[],it=0,fr=0;
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function g(){return Math.random()+Math.random()+Math.random()-1.5}
+  function size(){var r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)}
+  function init(){
+    var m=W<700?[[.3,.2],[.7,.5],[.4,.85]]:[[.62,.28],[.85,.55],[.7,.82]];
+    P=[];for(var i=0;i<170;i++){var q=m[i%3];P.push({x:(q[0]+g()*.07)*W,y:(q[1]+g()*.09)*H,k:0})}
+    C=[0,1,2].map(function(){var cx=W*(.5+Math.random()*.5),cy=H*Math.random();return{x:cx,y:cy,tx:cx,ty:cy}});it=0;
+  }
+  function assign(){P.forEach(function(p){var b=1e9;C.forEach(function(c,j){var d=(p.x-c.x)*(p.x-c.x)+(p.y-c.y)*(p.y-c.y);if(d<b){b=d;p.k=j}})})}
+  function update(){
+    C.forEach(function(c,j){var sx=0,sy=0,n=0;P.forEach(function(p){if(p.k===j){sx+=p.x;sy+=p.y;n++}});if(n){c.tx=sx/n;c.ty=sy/n}});it++;
+  }
+  function draw(){
+    x.clearRect(0,0,W,H);
+    P.forEach(function(p){var c=C[p.k];x.strokeStyle=COL[p.k]+'22';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(c.x,c.y);x.stroke()});
+    P.forEach(function(p){x.fillStyle=COL[p.k];x.beginPath();x.arc(p.x,p.y,3.2,0,6.283);x.fill()});
+    C.forEach(function(c,j){x.strokeStyle=COL[j];x.lineWidth=3;x.fillStyle='#f5f8fc';x.beginPath();x.arc(c.x,c.y,11,0,6.283);x.fill();x.stroke();x.lineWidth=1});
+    hud.textContent='k-means · k=3 · itération '+it;
+  }
+  var on=0;
+  function loop(){
+    fr++;C.forEach(function(c){c.x+=(c.tx-c.x)*.08;c.y+=(c.ty-c.y)*.08});assign();
+    if(fr%55===0){update();if(it>9)init()}
+    draw();requestAnimationFrame(loop);
+  }
+  function start(){size();init();assign();
+    if(calm){for(var i=0;i<10;i++){update();C.forEach(function(c){c.x=c.tx;c.y=c.ty});assign()}draw()}
+    else if(!on){on=1;loop()}}
+  cv.addEventListener('click',function(e){var r=cv.getBoundingClientRect();P.push({x:e.clientX-r.left,y:e.clientY-r.top,k:0})});
+  document.getElementById('rst').onclick=function(){fr=0;start()};
+  addEventListener('resize',function(){size();init()});
+  start();
+
+  /* Compteurs */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;io.unobserve(e.target);
+    var el=e.target,n=+el.dataset.n,s=el.dataset.s||'',t0=null;
+    function format(value){return (el.dataset.format==='fr'?value.toLocaleString('fr-FR'):value)+s}
+    function f(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);el.textContent=format(Math.round(n*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)}
+    calm?el.textContent=format(n):requestAnimationFrame(f);
+  })},{threshold:.6});
+  document.querySelectorAll('[data-n]').forEach(function(el){io.observe(el)});
+
+  /* Projets : galerie compacte et fiche projet en fenêtre dédiée */
+  var projects=Array.prototype.slice.call(document.querySelectorAll('#projets .proj'));
+  var projectDialog=document.getElementById('project-dialog');
+  var projectDescriptions=[
+    'Cette étude porte sur les facteurs de risque associés au cancer de la prostate chez les agriculteurs de la cohorte AGRICAN. Les données ont été préparées sous SAS, puis analysées sous R avec des statistiques descriptives et des modèles de Cox.',
+    'Le projet migre et analyse les données de la plateforme e-commerce brésilienne Olist dans MongoDB. Des collections et pipelines d’agrégation servent à calculer des indicateurs de vente, de satisfaction et de délai de livraison.',
+    'Mise en œuvre d’un processus complet de data mining pour prédire le risque de défaut de paiement. Après le nettoyage, le traitement du déséquilibre des classes et la comparaison de plusieurs modèles, le modèle retenu est intégré dans une application Streamlit.',
+    'À partir des profils de carrière agricole AGRICAN, le projet compare plusieurs méthodes de prédiction de la présence d’une maladie. Les données sont préparées et imputées par ACP, puis les modèles sont évalués sur 40 découpages apprentissage-test.',
+    'Conception de requêtes SQL pour extraire et structurer les données relationnelles, puis présentation des résultats dans un reporting clair.',
+    'Lecture et écriture de fichiers de données : organiser les informations, contrôler leur cohérence et préparer leur exploitation.',
+    'Préparation d’un tableau de données et production de statistiques descriptives pour repérer les premières tendances.',
+    'Étude du cycle de vie des données en entreprise, de leur collecte et stockage jusqu’à leur utilisation pour l’analyse.',
+    'Comparaison de salaires et d’indicateurs entre territoires, puis restitution des écarts dans des graphiques lisibles.',
+    'Construction d’une enquête, collecte des réponses et comparaison des résultats à l’aide de tableaux et graphiques.',
+    'Étude des liens entre variables réelles au moyen de modèles de régression et de graphiques de diagnostic.',
+    'Sélection d’indicateurs de performance et conception de visuels pour comparer des résultats et soutenir la décision.',
+    'Analyse des décès en France entre 2019 et 2022, avec étude des répartitions et synthèse des résultats sous forme de reporting.'
+  ];
+  var projectResults=[
+    'Préparation d’un jeu de données cohérent et analyses descriptives, puis modèles de Cox pour étudier les facteurs de risque associés.',
+    'Les agrégations produisent des indicateurs sur les prix, la satisfaction et les délais. Le rapport compare notamment les États ayant le moins de commandes.',
+    'Plusieurs classifieurs sont comparés après rééquilibrage SMOTE. Le modèle retenu est déployé dans une application Streamlit pour estimer le risque de défaut.',
+    'Les performances des modèles sont globalement proches, avec un léger avantage pour certaines méthodes d’ensemble.'
+  ];
+  var projectInfo={
+performanceIndicators:{presentation:`Ce projet consistait à construire des indicateurs de performance pour résumer une activité et faciliter le suivi de ses résultats.`,approach:`J’ai sélectionné des mesures pertinentes, organisé les informations et préparé leur présentation sous forme de visuels compréhensibles.`,result:`Les indicateurs rendent les résultats plus faciles à comparer et à interpréter.`,conclusion:`J’ai appris à choisir des indicateurs adaptés, à synthétiser des données et à communiquer les résultats de façon claire.`},survey:{presentation:`Cette SAÉ consistait à concevoir et mener une enquête quantitative auprès de 100 élèves du lycée Victor Hugo à Caen. En groupe de quatre, chacun a recueilli 25 questionnaires.`,approach:`Nous avons organisé la collecte, créé un dictionnaire de variables, puis codé et analysé les réponses dans RStudio à l’aide de tris à plat et de tris croisés. Le travail s’est terminé par une présentation orale des résultats.`,result:`L’enquête a permis de structurer les réponses et d’en tirer des tableaux et analyses pour décrire les élèves interrogés.`,conclusion:`J’ai appris à construire un questionnaire plus rigoureux, à collecter et préparer des données, puis à en présenter les résultats. Ce projet m’a aussi fait progresser sur RStudio, le travail en équipe et la prise de parole en public.`},    territoryEnglish:{presentation:`Ce projet consistait à présenter en anglais les caractéristiques économiques et culturelles d’un territoire, en s’appuyant sur des données et des visuels.`,approach:`J’ai sélectionné des repères pertinents et organisé les informations pour construire une présentation claire.`,result:`J’ai renforcé mon vocabulaire en anglais et appris à présenter des données territoriales de façon accessible.`},economicsCourse:{presentation:`Dans ce cours d’économie, nous avons étudié comment les données sont produites et utilisées au sein d’une entreprise.`,result:`L’exercice relie le cycle de vie des données au fonctionnement de l’entreprise.`},    bikeSummary:{presentation:`Ce projet en binôme porte sur les locations de vélos à New York. Nous préparons et synthétisons les données afin de mener une première exploration et de repérer les tendances et anomalies.`},
+    filesData:{presentation:`Ce projet part du fichier CSV Open Food Facts pour organiser des informations nutritionnelles et les intégrer dans une base de données relationnelle.`,approach:`Avec Python, les données sont nettoyées puis importées dans MySQL. Le travail comprend aussi la conception du modèle de données et une exploration des informations avec des graphiques.`,result:`Le traitement aboutit à une base aliments structurée, prête à être explorée et interrogée.`,conclusion:`Ce projet met en pratique la lecture de fichiers, le nettoyage des données et leur chargement dans une base relationnelle.`},    sgbd:{presentation:`Cette SAÉ consistait à créer une base relationnelle nommée instagram_clone, y insérer des données et produire des rapports à partir de la base.`,approach:`En groupe de trois, nous avons construit les tables, rédigé des requêtes SQL puis organisé les résultats dans des classeurs et rapports.`,result:`Les requêtes permettent d’extraire et de présenter les informations de la base pour répondre aux questions du projet.`,conclusion:`Ce travail m’a permis de renforcer mes compétences en SQL et en reporting de données.`},    sae301:{presentation:`Ce projet avait pour objectif de recueillir et d’analyser des données expérimentales à l’aide d’un plan d’expérience. L’étude portait sur l’influence de trois facteurs — température et durée de cuisson, proportion d’additifs — sur la résistance mécanique d’un matériau. L’approche associait méthodes statistiques et modélisation sous R.\n\nRéalisé dans le cadre d’une évaluation finale de quatre heures, le projet demandait de développer le script d’analyse puis de rédiger une synthèse structurée.`,organization:`Travail individuel, avec réunion hebdomadaire. Les ressources mobilisées étaient les travaux pratiques et des recherches personnelles.\n\nOutils : RStudio, Plotly, metR et patchwork. Livrables : rapport Word et scripts R.`,approach:`Les travaux pratiques et leurs corrections ont servi à consolider les notions de plan d’expérience. Pendant l’épreuve, les trois facteurs ont été codés à deux niveaux (-1 et +1). Le modèle a ensuite servi à analyser les effets principaux et les interactions, avec des visualisations dont une courbe d’isoréponse.\n\nUn script préparé et adapté à l’avance a permis de consacrer davantage de temps à l’interprétation et à la rédaction. Tous les éléments n’ont pas pu être finalisés dans le temps imparti.`,result:`L’analyse a permis d’étudier les effets des facteurs et leurs interactions, notamment à l’aide d’une courbe d’isoréponse.`,visualImage:`img/projects/plan-experience-cube.png`,visualCaption:`Plan factoriel avec trois facteurs : température, durée de cuisson et additifs.`,visualText:`Les huit sommets montrent les combinaisons des trois facteurs codés à deux niveaux. Les valeurs rouges indiquent les réponses observées et permettent de comparer leurs effets conjoints.`,conclusion:`Ce travail a renforcé mes compétences en analyse de données sous R et en plans d’expériences. J’ai découvert l’intérêt de metR et patchwork et appris à interpréter des courbes d’isoréponse pour représenter les interactions entre facteurs.`},
+    sae303:{presentation:`Ce projet analyse les prix de matières premières comme le café, le cacao et le pétrole, afin d’en étudier les tendances dans le temps.`,approach:`Les séries mensuelles sont explorées et représentées avec RStudio et R Markdown. Pour le Brent, le rapport compare la cotation observée à une régression lissée et une régression segmentée.`,result:`Le Brent augmente nettement entre 2020 et 2022, puis revient autour de 80. Les deux régressions résument la tendance générale, mais ne suivent pas les variations mensuelles.`,visualImage:`img/projects/brent-regressions.png`,visualCaption:`Évolution mensuelle du Brent avec régression lissée et segmentée.`,visualText:`Le graphique montre une hausse jusqu’en 2022, suivie d’une baisse puis d’une période plus stable. Les ajustements rouge et vert aident à lire la tendance malgré les fluctuations du cours observé.`,conclusion:`Ce travail permet de comparer une série réelle à deux méthodes de régression et de mieux distinguer tendance générale et variations de court terme.`,footer:`Analyse de séries temporelles et de tendances de prix pour les matières premières.`},    sae304:{presentation:`Ce projet porte sur la protection des données personnelles et l’application du RGPD dans leur traitement.`,approach:`J’ai étudié les bases légales, la minimisation des données, leur conservation, la sécurité et les droits des personnes.`,result:`L’analyse de cas concrets a permis d’identifier les précautions à prendre pour traiter des données dans le respect du RGPD.`,conclusion:`Ce travail m’a sensibilisé aux enjeux de conformité et de protection des données.`},    sae401:{presentation:`Ce projet analyse les scores du Grand Prix de golf de la Côte d’Albâtre 2024 et leur relation avec l’index des joueurs.`,approach:`Les résultats des trois tours ont été préparés puis étudiés avec des régressions linéaires, des tests statistiques et des courbes de régression lissée.`,result:`Les scores et l’index présentent une association positive sur les trois tours. La relation reste visible au Tour 3, avec une dispersion plus importante et un ralentissement pour les index élevés.`,visualImage:`img/projects/golf-index-scores.png`,visualCaption:`Relation entre l’index des joueurs et les scores des trois tours.`,visualText:`Les trois graphiques montrent une tendance positive : un index plus élevé est généralement associé à un score plus élevé. Au Tour 3, les points sont plus dispersés et la courbe lissée indique un ralentissement aux index les plus élevés.`,conclusion:`Ce projet met en pratique la régression et les tests statistiques pour analyser les performances sportives.`,footer:`Analyse statistique des scores et de l’index des joueurs au Grand Prix de golf 2024.`},    sae402:{presentation:`Ce projet analyse les parcours agricoles de la cohorte AGRICAN pour repérer des profils d’exposition similaires.`,approach:`Les activités agricoles sont résumées par des ratios. Une ACP réduit le nombre de dimensions, puis un clustering regroupe les parcours proches.`,result:`L’analyse retient quatre groupes de parcours agricoles. Les trois premières dimensions de l’ACP expliquent ensemble 47,7 % de la variance.`,visualImage:`img/projects/agrican-pca-variance.png`,visualCaption:`Part de variance expliquée par les dimensions de l’ACP.`,visualText:`La première dimension explique 25,4 % de la variance, puis les deux suivantes 11,6 % et 10,7 %. L’ACP résume ainsi les données en quelques axes avant le regroupement des profils.`,conclusion:`Ce projet combine ACP et clustering pour décrire la diversité des parcours agricoles de la cohorte AGRICAN.`,footer:`Analyse multivariée des parcours agricoles et des profils d’exposition AGRICAN.`},    prenoms:{presentation:`Ce projet explore plus de 2,6 millions de naissances enregistrées en France entre 1900 et 2017. Il étudie les prénoms selon le sexe, l’année et le département.`,approach:`J’ai préparé les données puis réalisé des analyses et des visualisations pour suivre l’évolution des prénoms, comparer les départements et observer certains cas, dont le prénom Marie en Normandie.`,result:`Les graphiques permettent de comparer les prénoms et les naissances dans le temps et entre territoires, notamment à l’aide d’une carte thermique par département normand.`,conclusion:`Ce projet m’a permis de renforcer mes compétences en programmation statistique, en exploration de données et en datavisualisation avec R.`},
+    cosql:{presentation:`Ce projet étudie le modèle coSQL comme une piste théorique pour rapprocher les bases relationnelles SQL et les bases NoSQL. Il s’appuie notamment sur les travaux d’Erik Meijer et Gavin Bierman.`,organization:`Étude documentaire réalisée en groupe dans le cadre de la ressource Bases de données NoSQL.`,approach:`Le rapport compare les modèles relationnel et objet, explique le problème d’impedance mismatch, puis présente la dualité SQL/coSQL. Il étudie aussi le rôle des monades et de LINQ dans la composition de requêtes communes aux deux paradigmes.`,result:`L’étude montre comment coSQL peut servir de cadre théorique pour rapprocher les deux modèles, tout en tenant compte de leurs différences de structure et de fonctionnement.`,conclusion:`Ce travail m’a permis de mieux comprendre les approches SQL et NoSQL, leurs complémentarités et les enjeux d’interopérabilité.`},europeennes:{presentation:`Ce projet porte sur l’analyse des résultats des élections européennes de 2024. Les données par bureau de vote ont été organisées afin d’étudier la participation et les scores des listes, puis de comparer les territoires.`,approach:`Les résultats ont été structurés par bureau de vote, puis représentés à plusieurs échelles avec des tableaux, des graphiques et des cartes.`,result:`La carte des votes écologistes montre des scores régionaux plus élevés en Bretagne (9,6 %) et dans les Pays de la Loire (9,5 %), et plus faibles en Corse (4,5 %).`,visualImage:`img/projects/elections-ecology-map.png`,visualCaption:`Part des votes écologistes par région aux élections européennes de 2024.`,visualText:`La carte met en évidence des écarts territoriaux : les scores représentés sont particulièrement élevés dans l’Ouest et plus faibles en Corse.`,conclusion:`Ce projet m’a appris à organiser des résultats électoraux, comparer les territoires et présenter les écarts avec une carte.`},
+    deathsFrance:{presentation:`Ce projet étudie les décès survenus en France entre 2019 et 2022. Une partie de l’analyse se concentre sur la Normandie, pour comparer leur répartition selon le sexe, le département et l’année.`,approach:`Les données ont été organisées par année et département, puis représentées par des graphiques en barres afin de comparer les parts masculines et féminines.`,result:`En Normandie, la répartition entre les sexes reste proche de l’équilibre dans les cinq départements et sur les quatre années observées.`,visualImage:`img/projects/deces-normandie-par-sexe.png`,visualCaption:`Répartition des décès en Normandie selon le sexe, par département et par année.`,visualText:`Les quatre graphiques montrent des proportions proches de 50 % pour les hommes et les femmes. Les écarts varient légèrement selon le département et l’année, sans déséquilibre marqué.`,conclusion:`Ce projet m’a permis de pratiquer la comparaison de données dans le temps et entre territoires, puis de présenter les résultats avec des graphiques lisibles.`},sampling:{presentation:`Ce projet de première année étudie l’estimation d’une moyenne par sondage simple, à partir de séries de données et de simulations.`,organization:`Projet individuel de SAÉ, réalisé sous SAS à partir de fichiers de données.`,approach:`J’ai étudié la distribution d’une première série avec un histogramme et un graphique Q-Q, puis comparé plusieurs échantillons et simulé des moyennes pour différentes tailles d’échantillon.`,result:`L’échantillon 1 est asymétrique vers la droite : la courbe normale superposée ne décrit pas parfaitement sa distribution. Les simulations montrent aussi comment la taille de l’échantillon influence la distribution des moyennes.`,visualImage:`img/projects/sondage-ech1-distribution.png`,visualCaption:`Distribution de l’échantillon 1 et courbe normale ajustée.`,visualText:`Les valeurs sont surtout concentrées autour de 0,6, avec une longue queue vers les valeurs élevées. La courbe normale (moyenne 1,005 ; écart-type 1,0036) donne un repère de comparaison, mais épouse imparfaitement cette asymétrie.`,conclusion:`Ce projet m’a appris à examiner une distribution avant de choisir un modèle et à comprendre l’effet de la taille d’échantillon sur l’estimation d’une moyenne.`},
+    awsScoring:{presentation:`Ce projet met en place un pipeline Big Data de scoring crédit destiné à estimer le risque de défaut de paiement. Il réunit plusieurs sources de données bancaires pour préparer des informations utiles à la modélisation.`,organization:`Projet de data mining et de machine learning appliqué au secteur bancaire.`,approach:`Le flux AWS Glue récupère les données du Data Catalog, agrège les historiques de paiement et les rapproche des informations de demande de prêt. Les données préparées alimentent ensuite la modélisation avec Apache Spark et les méthodes de classification.`,result:`Le pipeline automatise la préparation et l’enrichissement des données avant le scoring. La capture montre les étapes de lecture, d’agrégation et de jointure dans AWS Glue.`,visualImage:`img/projects/aws-glue-workflow.png`,visualCaption:`Flux de préparation des données dans AWS Glue.`,visualText:`Le workflow lit plusieurs sources du Data Catalog, agrège les données de solde et d’historique, puis les rapproche par jointure pour construire le jeu utilisé par le scoring.`,conclusion:`Ce projet m’a permis de découvrir une chaîne Big Data allant de l’intégration des sources à la préparation des variables pour un modèle de scoring.`},
+    cancer:{presentation:`Cette étude examine les liens entre les caractéristiques individuelles, les habitudes de vie, les expositions agricoles et le risque de cancer de la prostate chez les agriculteurs de la cohorte AGRICAN. Elle s’appuie sur le suivi de 72 109 hommes recrutés entre 2005 et 2007, avec des informations recueillies par questionnaire et les cas identifiés à partir des registres FRANcIM.`,approach:`Les associations entre facteurs individuels, pratiques agricoles et survenue du cancer ont été étudiées à l’aide d’un modèle de Cox, avec l’âge comme échelle de temps. Les résultats sont présentés sous forme de rapports de risque (HR), d’intervalles de confiance à 95 % et de valeurs p.`,result:`Dans les résultats présentés, une consommation d’alcool au moins sept fois par semaine est associée à un risque estimé supérieur de 23,7 % à la catégorie de référence (HR 1,237 ; IC 95 % 1,078–1,418 ; p = 0,0024). L’élevage bovin est associé à une hausse estimée de 10 % (HR 1,100 ; p = 0,041), tout comme les soins aux bovins (HR 1,100 ; p = 0,0204). Ces associations décrivent les résultats de l’étude et ne démontrent pas à elles seules une causalité.`,visualImage:`img/projects/cancer-results.png`,visualCaption:`Extrait des résultats majeurs du rapport AGRICAN.`,visualText:`Le tableau ci-dessous met en évidence des associations statistiquement significatives pour la consommation élevée d’alcool et certaines expositions aux bovins. Les rapports de risque sont proches de 1,1 pour l’élevage et les soins aux bovins, et de 1,237 pour la consommation d’alcool indiquée.`,conclusion:`L’étude met en évidence des associations entre certaines habitudes de vie ou expositions agricoles et le risque de cancer de la prostate. Elle souligne l’intérêt d’étudier ces expositions dans la durée et d’interpréter les résultats en tenant compte des facteurs de confusion et des limites propres aux études observationnelles.`,footer:`Étude des liens entre habitudes de vie, expositions professionnelles et risque de cancer dans la cohorte AGRICAN.`},
+    agricanModels:{presentation:`Ce projet étudie si les profils de carrière agricole peuvent aider à prédire la présence d’une maladie dans la cohorte AGRICAN. Les données portent sur 12 052 personnes et décrivent 18 activités agricoles à l’aide de ratios de pratique.`,approach:`Après l’exploration et le nettoyage des données, plusieurs modèles ont été comparés : régression logistique, bagging, boosting, méthodes à base d’arbres et réseaux de neurones. Les performances ont été évaluées sur 40 découpages apprentissage-test avec la sensibilité et la spécificité.`,result:`Les résultats sont assez proches selon les méthodes : la sensibilité moyenne se situe autour de 0,78 et la spécificité autour de 0,97. Les ensembles et certaines méthodes plus complexes obtiennent parfois de légers gains, tandis que la régression logistique reste compétitive.`,visualImage:`img/projects/agrican-model-comparison.png`,visualCaption:`Comparaison de la sensibilité et de la spécificité des modèles linéaires.`,visualText:`Les boîtes à moustaches montrent des performances globalement voisines. Les sensibilités tournent autour de 0,78 et les spécificités autour de 0,97 ; les écarts entre modèles restent modérés.`,conclusion:`Les parcours agricoles apportent une information utile pour étudier le risque de maladie, mais ne suffisent pas seuls à l’expliquer.`,footer:`Comparaison de modèles statistiques pour prédire la présence d’une maladie dans la cohorte AGRICAN.`},    creditDefault:{presentation:`Ce projet de scoring crédit vise à estimer si une demande de prêt présente un risque de défaut de remboursement. L’étude combine sept fichiers de données bancaires afin de construire un profil plus complet des demandeurs, puis de comparer des modèles de classification capables de distinguer les clients solvables des clients à risque.`,approach:`Les sept sources ont été fusionnées à partir de l’identifiant client. Le jeu regroupé comptait 307 511 observations et 224 colonnes ; après nettoyage, traitement des valeurs manquantes et retrait de variables peu informatives ou redondantes, le jeu utilisé pour la modélisation comptait 152 variables.
+
+La classe de défaut étant minoritaire (environ 8 %), SMOTE a été utilisé pour rééquilibrer les données d’entraînement. La régression logistique, Random Forest et XGBoost ont ensuite été comparés. Le modèle a enfin été intégré dans une application Streamlit pour obtenir une estimation à partir des caractéristiques d’un demandeur.`,result:`Les données montrent un fort déséquilibre entre les clients solvables (environ 92 %) et ceux en défaut (environ 8 %). Le rapport indique que SMOTE améliore le rappel de la classe minoritaire de 475 % dans la comparaison illustrée, mais la matrice de confusion montre que les défauts restent difficiles à détecter. L’évaluation considère donc aussi le rappel, la matrice de confusion et l’AUC-ROC, car l’accuracy seule masquerait les erreurs sur les clients à risque.`,visualImage:`img/projects/credit-ext-source-2.png`,visualCaption:`Distribution de EXT_SOURCE_2 selon le statut de remboursement (TARGET).`,visualText:`Le graphique compare la distribution de EXT_SOURCE_2 pour les clients ayant remboursé leur prêt (TARGET 0) et ceux en défaut (TARGET 1). La courbe rouge est davantage présente aux scores plus faibles, tandis que la courbe verte se concentre davantage vers les scores élevés : cette variable aide donc à distinguer les profils, sans suffire à elle seule pour décider du risque.`,conclusion:`Le projet parcourt toute une chaîne de data science, de la fusion et du nettoyage de données jusqu’au déploiement d’un outil de scoring. Il met aussi en évidence le défi central de ce type d’analyse : repérer les défauts rares sans se fier uniquement à la performance globale du modèle.`,footer:`Un pipeline de scoring crédit qui prépare les données, compare des modèles et estime le risque de défaut.`},    olist:{presentation:`Ce projet exploite les données de la plateforme e-commerce brésilienne Olist, qui rassemble des informations sur les commandes, les clients, les produits, les paiements, les avis et les livraisons. L’objectif est de centraliser ces données et de les organiser pour suivre l’activité de la boutique à l’aide d’indicateurs et d’un tableau de bord interactif.`,approach:`Les différentes tables de données sont préparées et rapprochées afin de construire une vue d’ensemble de l’activité e-commerce. Le tableau de bord Qlik Sense rassemble ensuite des indicateurs de chiffre d’affaires, de volume de commandes, de délai de livraison et de satisfaction, avec des filtres pour explorer les résultats par période, État, mode de paiement ou catégorie de produit.`,result:`Le tableau de bord présente un chiffre d’affaires de 16 643 731 BRL, environ 99,44 k commandes, un délai moyen de livraison de 12,49 jours et une note moyenne de 4,02. Il permet de comparer les commandes par État, de suivre l’évolution mensuelle du chiffre d’affaires et d’examiner les notes clients.`,visualImage:`img/projects/olist-dashboard.png`,visualCaption:`Tableau de bord de performance e-commerce réalisé à partir des données Olist.`,visualText:`Le tableau de bord donne une vue d’ensemble des ventes, des commandes, des délais et des évaluations. Les filtres permettent d’affiner la lecture selon l’année, le mode de paiement ou la catégorie de produit.`,conclusion:`Ce projet montre comment réunir plusieurs sources e-commerce et transformer leurs données en indicateurs lisibles pour suivre l’activité et orienter l’analyse.`,footer:`Une analyse des ventes, des commandes, des livraisons et des avis clients à partir des données Olist.`}
+  };
+  var originalProjectOrder=projects.slice();
+  function projectPriority(card){if(card.dataset.projectDocument)return 0;var info=projectInfo[card.dataset.projectInfo];return info&&(info.visualImage||(info.approach&&info.conclusion))?1:2}
+  projects.sort(function(a,b){return projectPriority(a)-projectPriority(b)||originalProjectOrder.indexOf(a)-originalProjectOrder.indexOf(b)});
+  var projectGrid=document.querySelector('#projects-carousel .grid');
+  projects.forEach(function(card){projectGrid.appendChild(card)});
+  projects.forEach(function(card,index){
+    var body=card.querySelector('.proj-body'),image=card.querySelector('.proj-image'),summary=body.querySelector('p'),chips=body.querySelector('.chips');
+    var title=body.querySelector('h3').textContent.trim();
+    var toggle=document.createElement('button');toggle.className='proj-toggle';toggle.type='button';toggle.setAttribute('aria-label','Entrer dans le projet : '+title);toggle.title='Découvrir ce projet';
+    toggle.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+    body.insertBefore(toggle,body.querySelector('h3'));
+    toggle.addEventListener('click',function(){
+      var dialogImage=document.getElementById('project-dialog-image'),dialogTools=document.getElementById('project-dialog-tools');
+      var info=projectInfo[card.dataset.projectInfo]||null,oldIndex=index<4?index:index-6;
+      projectDialog.classList.toggle('no-visual',card.dataset.projectNoVisual==='true');
+      document.getElementById('project-dialog-title').textContent=title;
+      document.getElementById('project-dialog-summary').textContent=summary.textContent;
+      var projectResource=document.getElementById('project-dialog-resource');projectResource.hidden=!card.dataset.projectDocument;if(card.dataset.projectDocument)projectResource.href=card.dataset.projectDocument;
+      document.getElementById('project-dialog-description').textContent=info?info.presentation:(projectDescriptions[oldIndex]||summary.textContent);
+      document.getElementById('project-dialog-result').textContent=info?info.result:(projectResults[oldIndex]||summary.textContent);
+      var visualsSection=document.getElementById('project-visuals-section'),visualImage=document.getElementById('project-dialog-detail-image');visualsSection.hidden=!(info&&info.visualImage);if(info&&info.visualImage){visualImage.src=info.visualImage;visualImage.alt=info.visualCaption||title;document.getElementById('project-dialog-visual-text').textContent=info.visualText||'';document.getElementById('project-dialog-visual-caption').textContent=info.visualCaption||'';}
+      var footerSummary=document.getElementById('project-dialog-footer-summary');footerSummary.hidden=!(info&&info.footer);footerSummary.textContent=info&&info.footer?info.footer:'';
+      [['organization','Organisation du travail'],['approach','Démarche et résolution'],['conclusion','Conclusion']].forEach(function(item){var key=item[0],section=document.getElementById('project-'+key+'-section'),target=document.getElementById('project-dialog-'+key);section.hidden=!(info&&info[key]);target.textContent=info&&info[key]?info[key]:''});
+      if(image){dialogImage.src=image.getAttribute('src');dialogImage.alt='Illustration du projet : '+title}else{dialogImage.removeAttribute('src');dialogImage.alt=''}
+      dialogTools.replaceChildren();if(chips)Array.prototype.forEach.call(chips.querySelectorAll('span'),function(chip){var tag=document.createElement('span');tag.textContent=chip.textContent;dialogTools.appendChild(tag)});
+      projectDialog.showModal();
+    });
+  });
+  var closeProjectDialog=document.querySelector('.project-dialog-close');
+  var projectZoom=document.querySelector('.project-zoom');
+  projectZoom.addEventListener('click',function(){var zoomed=projectDialog.classList.toggle('is-zoomed');projectZoom.setAttribute('aria-label',zoomed?'Réduire la fiche projet':'Agrandir la fiche projet');projectZoom.title=zoomed?'Réduire la fiche projet':'Agrandir la fiche projet'});
+  closeProjectDialog.addEventListener('click',function(){projectDialog.classList.remove('is-zoomed');projectDialog.close()});
+  projectDialog.addEventListener('close',function(){projectDialog.classList.remove('is-zoomed')});
+  projectDialog.addEventListener('click',function(event){if(event.target===projectDialog)projectDialog.close()});
+  var visualLightbox=document.getElementById('visual-lightbox'),visualLightboxImage=document.getElementById('visual-lightbox-image'),visualLightboxCaption=document.getElementById('visual-lightbox-caption'),openVisualButton=document.querySelector('.project-detail-image-open');
+  openVisualButton.addEventListener('click',function(){var detailImage=document.getElementById('project-dialog-detail-image');visualLightboxImage.src=detailImage.src;visualLightboxImage.alt=detailImage.alt;visualLightboxCaption.textContent=document.getElementById('project-dialog-visual-caption').textContent;visualLightbox.showModal()});
+  document.querySelector('.visual-lightbox-close').addEventListener('click',function(){visualLightbox.close()});
+  visualLightbox.addEventListener('click',function(event){if(event.target===visualLightbox)visualLightbox.close()});
+  var projectPage=0,pageSize=4,projectPages=Math.ceil(projects.length/pageSize),previousProjects=document.getElementById('projects-previous'),nextProjects=document.getElementById('projects-next'),pageIndicator=document.getElementById('projects-page-indicator'),projectsCarousel=document.getElementById('projects-carousel');
+  function showProjectPage(){var first=projectPage*pageSize,last=Math.min(first+pageSize,projects.length);projects.forEach(function(card,index){card.classList.toggle('proj-collapsed',index<first||index>=last)});previousProjects.disabled=projectPage===0;nextProjects.disabled=projectPage>=projectPages-1;pageIndicator.textContent=(first+1)+'–'+last+' / '+projects.length}
+  previousProjects.addEventListener('click',function(){if(projectPage>0){projectPage--;showProjectPage()}});
+  nextProjects.addEventListener('click',function(){if(projectPage<projectPages-1){projectPage++;showProjectPage()}});
+  showProjectPage();
+  var projectsToggle=document.getElementById('projects-toggle'),projectExplorer=document.getElementById('project-explorer'),explorerGrid=document.getElementById('project-explorer-grid'),domainFilter=document.getElementById('project-domain'),technologyFilter=document.getElementById('project-technology'),searchFilter=document.getElementById('project-search'),resultCount=document.getElementById('project-explorer-count'),emptyMessage=document.getElementById('project-explorer-empty');
+  var explorerCards=[],technologies=new Set();
+  function projectText(card){return (card.querySelector('h3').textContent+' '+card.querySelector('.proj-body p').textContent+' '+Array.from(card.querySelectorAll('.chips span')).map(function(x){return x.textContent}).join(' ')).toLocaleLowerCase('fr')}
+  function projectHasDomain(card,domain){var text=projectText(card);var rules={ml:/machine learning|classification|prédiction|prédict|défaut|cox|ensemble/,statistics:/statistique|régression|anova|échantillonn|plan d.expérience|série temporelle|acp|clustering|sondage|cox/,data:/data|reporting|indicateur|dashboard|kpi|warehouse|tableau de bord/,database:/sql|base de données|mongodb|olist|sgbd|requête|fichier/,visual:/visual|tableau|graphique|poster|dashboard|reporting/};if(domain==='other')return !Object.keys(rules).some(function(key){return projectHasDomain(card,key)});return !domain||domain==='all'||!!rules[domain].test(text)}
+  projects.forEach(function(card,index){var clone=card.cloneNode(true),toggle=clone.querySelector('.proj-toggle');clone.classList.remove('proj-collapsed');clone.removeAttribute('hidden');clone.dataset.explorerIndex=index;Array.prototype.forEach.call(clone.querySelectorAll('.chips span'),function(chip){technologies.add(chip.textContent.trim())});if(toggle)toggle.addEventListener('click',function(){projects[index].querySelector('.proj-toggle').click()});explorerGrid.appendChild(clone);explorerCards.push(clone)});
+  Array.from(technologies).sort(function(a,b){return a.localeCompare(b,'fr')}).forEach(function(label){var option=document.createElement('option');option.value=label;option.textContent=label;technologyFilter.appendChild(option)});
+  function filterExplorer(){var domain=domainFilter.value,technology=technologyFilter.value,query=searchFilter.value.trim().toLocaleLowerCase('fr'),shown=0;explorerCards.forEach(function(card){var matchesDomain=projectHasDomain(card,domain),matchesTech=technology==='all'||Array.prototype.some.call(card.querySelectorAll('.chips span'),function(chip){return chip.textContent.trim()===technology}),matchesSearch=!query||projectText(card).indexOf(query)!==-1,visible=matchesDomain&&matchesTech&&matchesSearch;card.hidden=!visible;if(visible)shown++});resultCount.textContent=shown+' projet'+(shown>1?'s':'')+' affiché'+(shown>1?'s':'');emptyMessage.hidden=shown!==0}
+  if(projectsToggle){projectsToggle.addEventListener('click',function(){projectExplorer.showModal();projectsToggle.setAttribute('aria-expanded','true');filterExplorer()})}
+  document.querySelector('.project-explorer-close').addEventListener('click',function(){projectExplorer.close()});
+  projectExplorer.addEventListener('close',function(){projectsToggle.setAttribute('aria-expanded','false')});
+  domainFilter.addEventListener('change',filterExplorer);technologyFilter.addEventListener('change',filterExplorer);searchFilter.addEventListener('input',filterExplorer);
+  document.getElementById('project-reset').addEventListener('click',function(){domainFilter.value='all';technologyFilter.value='all';searchFilter.value='';filterExplorer();searchFilter.focus()});
+  filterExplorer();})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement,button=document.getElementById('theme-toggle');
+  try{if(localStorage.getItem('balla-theme')==='dark')root.dataset.theme='dark'}catch(e){}
+  function sync(){var dark=root.dataset.theme==='dark';button.setAttribute('aria-label',dark?'Activer le thème clair':'Activer le thème sombre');button.title=dark?'Passer au thème clair':'Passer au thème sombre'}
+  sync();button.addEventListener('click',function(){var dark=root.dataset.theme!=='dark';if(dark)root.dataset.theme='dark';else delete root.dataset.theme;try{localStorage.setItem('balla-theme',dark?'dark':'light')}catch(e){}sync()});
+})();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('.site-nav'),toggle=document.querySelector('.nav-menu-toggle'),links=document.querySelector('.nav-links'),sectionLinks=Array.from(document.querySelectorAll('.nav-links a[href^="#"]')),homeLink=document.querySelector('.nav-links a[href="home.html"]');
+  function closeMenu(){toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Ouvrir le menu');links.classList.remove('is-open')}
+  toggle.addEventListener('click',function(){var open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu');links.classList.toggle('is-open',open)});
+  links.addEventListener('click',function(event){if(event.target.closest('a'))closeMenu()});
+  window.addEventListener('scroll',function(){nav.classList.toggle('is-compact',window.scrollY>24)},{passive:true});
+  if('IntersectionObserver' in window){var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){var isAccueil=entry.target.id==='accueil';sectionLinks.forEach(function(link){if(!isAccueil&&link.getAttribute('href')==='#'+entry.target.id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')});if(homeLink){if(isAccueil)homeLink.setAttribute('aria-current','location');else homeLink.removeAttribute('aria-current')}}})},{rootMargin:'-25% 0px -60% 0px',threshold:0});sectionLinks.forEach(function(link){var section=document.querySelector(link.getAttribute('href'));if(section)observer.observe(section)});var accueil=document.getElementById('accueil');if(accueil)observer.observe(accueil)}
+})();
+</script>
+<script>
+(function(){
+  var curtain=document.getElementById('end-curtain'),message=document.getElementById('end-curtain-message'),title=document.getElementById('end-curtain-title'),subtitle=document.getElementById('end-curtain-subtitle'),threshold=560,frame=0,previousProgress=0,hasReachedEnd=false,isReturning=false;
+  function update(){
+    frame=0;
+    var maxScroll=Math.max(0,document.documentElement.scrollHeight-window.innerHeight);
+    var progress=maxScroll?Math.max(0,Math.min(1,(threshold-(maxScroll-window.scrollY))/threshold)):0;
+    curtain.style.setProperty('--end-progress',progress.toFixed(3));
+    curtain.classList.toggle('is-active',progress>.015);
+    var closed=progress>.985;
+    var movingUp=progress<previousProgress-.002;
+    var movingDown=progress>previousProgress+.002;
+    if(closed){hasReachedEnd=true;isReturning=false;title.textContent='Fin de la visite.';subtitle.textContent='La data, elle, continue !'}
+    else if(movingUp&&hasReachedEnd&&progress>.04){isReturning=true;title.textContent='Oups, tu veux revenir ?';subtitle.textContent='La visite continue juste au-dessus.'}
+    else if(movingDown){isReturning=false;title.textContent='Fin de la visite.';subtitle.textContent='La data, elle, continue !'}
+    else if(progress<=.04){isReturning=false;hasReachedEnd=false;title.textContent='Fin de la visite.';subtitle.textContent='La data, elle, continue !'}
+    curtain.classList.toggle('is-closed',closed);
+    curtain.classList.toggle('is-returning',isReturning&&progress>.04);
+    message.setAttribute('aria-hidden',String(!closed));
+    if(isReturning&&progress>.04)message.setAttribute('aria-hidden','false');
+    previousProgress=progress;
+  }
+  function schedule(){if(!frame)frame=requestAnimationFrame(update)}
+  window.addEventListener('scroll',schedule,{passive:true});
+  window.addEventListener('resize',schedule,{passive:true});
+  update();
+})();
+</script>
+<script>
+(function(){
+  var form=document.getElementById('contact-form');
+  if(!form)return;
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    var email=document.getElementById('contact-email-input').value.trim();
+    var message=document.getElementById('contact-message-input').value.trim();
+    var subject=encodeURIComponent('Message depuis mon portfolio');
+    var body=encodeURIComponent('Adresse de réponse : '+email+'\n\n'+message);
+    window.location.href='mailto:balla.traore@etu.univ-poitiers.fr?subject='+subject+'&body='+body;
+  });
+})();
+</script>
+</script></body>
+</html>
